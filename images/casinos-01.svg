@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f1a2e;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#1a2d4a;stop-opacity:1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <!-- Building silhouette -->
+  <rect x="150" y="80" width="500" height="370" fill="#1a2d4a" rx="8"/>
+  <rect x="180" y="100" width="440" height="40" fill="#F6B40E" opacity="0.15" rx="4"/>
+  <!-- Lights -->
+  <circle cx="300" cy="200" r="8" fill="#F6B40E" opacity="0.4"/>
+  <circle cx="400" cy="200" r="8" fill="#75AADB" opacity="0.4"/>
+  <circle cx="500" cy="200" r="8" fill="#F6B40E" opacity="0.4"/>
+  <circle cx="350" cy="280" r="6" fill="#75AADB" opacity="0.3"/>
+  <circle cx="450" cy="280" r="6" fill="#F6B40E" opacity="0.3"/>
+  <!-- Water reflection -->
+  <rect x="0" y="400" width="800" height="50" fill="#0a1520"/>
+  <line x1="200" y1="410" x2="600" y2="410" stroke="#F6B40E" stroke-width="1" opacity="0.2"/>
+  <line x1="250" y1="425" x2="550" y2="425" stroke="#75AADB" stroke-width="1" opacity="0.15"/>
+  <text x="400" y="370" font-family="Inter, sans-serif" font-size="18" fill="rgba(255,255,255,0.4)" text-anchor="middle">Casino Flotante — Buenos Aires</text>
+</svg>

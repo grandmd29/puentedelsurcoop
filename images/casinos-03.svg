@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a2a1a;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#2a4a2a;stop-opacity:1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <!-- Shield / Check icon -->
+  <path d="M400 100 L460 130 L460 220 Q460 280 400 320 Q340 280 340 220 L340 130 Z" fill="none" stroke="#75AADB" stroke-width="3" opacity="0.5"/>
+  <path d="M375 210 L395 230 L430 190" fill="none" stroke="#34D399" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Text -->
+  <text x="400" y="370" font-family="Inter, sans-serif" font-size="18" fill="rgba(255,255,255,0.4)" text-anchor="middle">Juego Responsable</text>
+  <!-- Decorative dots -->
+  <circle cx="200" cy="200" r="4" fill="#F6B40E" opacity="0.2"/>
+  <circle cx="600" cy="250" r="3" fill="#75AADB" opacity="0.2"/>
+  <circle cx="150" cy="350" r="5" fill="#34D399" opacity="0.15"/>
+  <circle cx="650" cy="150" r="4" fill="#F6B40E" opacity="0.2"/>
+</svg>

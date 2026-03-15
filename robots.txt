@@ -1,0 +1,10 @@
+# robots.txt for puentedelsurcoop.com.ar
+
+User-agent: *
+Allow: /
+
+Disallow: /css/
+Disallow: /js/
+
+# Sitemap
+Sitemap: https://puentedelsurcoop.com.ar/sitemap.xml
